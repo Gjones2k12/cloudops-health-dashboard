@@ -1,15 +1,11 @@
 variable "aws_region" {
-  default = "us-east-1"
+  description = "AWS region for resources"
+  type        = string
+  default     = "us-east-1"
 }
 
-variable "aws_account_id" {
-  default = "654654294624"
-}
-
-variable "app_name" {
-  default = "cloudops-dashboard"
-}
-
-variable "container_port" {
-  default = 5000
+variable "repo_name" {
+  description = "ECR repository name"
+  type        = string
+  default     = "cloudops-dashboard"
 }
