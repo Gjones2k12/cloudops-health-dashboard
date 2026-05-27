@@ -1,0 +1,11 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Large/local files
+*.zip
+*.tar
+*.tar.gz
+*.pem
