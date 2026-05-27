@@ -44,10 +44,10 @@ jobs:
         run: |
           docker push $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$ECR_REPOSITORY:latest
 
-      - name: Force ECS new deployment
-        run: |
-          aws ecs update-service \
-            --cluster $ECS_CLUSTER \
-            --service $ECS_SERVICE \
-            --force-new-deployment \
-            --region $AWS_REGION
+     # - name: Force ECS new deployment
+      #  run: |
+       #   aws ecs update-service \
+        #    --cluster $ECS_CLUSTER \
+         #   --service $ECS_SERVICE \
+          #  --force-new-deployment \
+           # --region $AWS_REGION
